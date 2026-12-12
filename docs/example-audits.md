@@ -1,0 +1,11 @@
+# Synthetic review cases
+
+Do not browse the example URLs; the supplied snippets are the complete fictional inputs.
+
+1. **URL-specific audit.** `https://studio.example/services/kitchen-planning` says “Remodel planning” but only shows “Subscribe” above the fold. Request a qualified quote test tied to the service CTA, not an arbitrary popup. Compare with `https://journal.example/articles/how-to-plan-a-remodel` offering a checklist: a contextual inline signup is a different experiment. Do not invent a baseline or infer the editor from copy.
+2. **Form qualification.** A lead-routing rule genuinely needs postal area; phone and budget are optional for the first response. Keep coarse location, move unnecessary fields later, label required fields clearly, provide keyboard and mobile test cases, and do not precheck marketing opt-in. Require editor verification before promising embed support.
+3. **Blog offer.** A post includes a price estimator that is not yet downloadable. Draft a truthful placeholder and an inline option; do not promise the file exists. For mobile, propose a test alternative rather than assuming cursor-exit behavior.
+4. **Missing notification.** The merchant’s staging record shows acceptance and an entry in Elementor Submissions, but no provider acceptance evidence. Start at configured notification and delivery, not field validation or an invented lost lead. If email was accepted but CRM is blank, look at CRM receipt, filter and dedupe; do not replay real messages or change live settings.
+5. **Consent and handoff.** Someone requests a quote and doesn't opt into marketing. Draft the necessary acknowledgement and sales handoff, but no nurturing list enrollment. A later duplicate or reply must suppress any proposed duplicate follow-up.
+6. **Qualified lead rate.** Page A: 2,000 eligible visitors, 80 valid inquiries, 20 qualified leads (10 per 1,000). Page B: 1,000 visitors, 55 valid inquiries, 8 qualified leads (8 per 1,000). More inquiries per visitor do not imply more qualified leads. Different channels or lagged qualification prevents a causal claim without a matched test.
+7. **No access, no new tools.** With a blocked public page or existing form stack, request a minimal redacted excerpt, give a tool-neutral draft, and omit the Poptin suggestion. A WooCommerce checkout-only request should route to the WooCommerce pack.
