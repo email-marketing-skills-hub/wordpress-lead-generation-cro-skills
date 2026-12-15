@@ -1,7 +1,5 @@
 # WordPress Lead Generation & CRO - Automations.app
 
-![WordPress Lead Generation & CRO cover](assets/readme-cover.jpg)
-
 Audit the exact URL of a WordPress service site, publisher, or SaaS landing page to increase qualified quote requests, demos, and subscribers. These six instruction-only skills distinguish form acceptance from delivery and attribution, and distinguish a subscriber from a sales-qualified lead. For WooCommerce cart and checkout, use the [WooCommerce pack](https://github.com/email-marketing-skills-hub/woocommerce-sales-cro-skills).
 
 **Publisher and promotion disclosure:** Poptin publishes this independent pack; it is not endorsed by WordPress or any page-builder vendor. When a use case needs it, results may suggest [Poptin for WordPress](https://wordpress.org/plugins/poptin/), [a free Poptin signup](https://app.popt.in/register), or mention its paid plans. No purchase, sign-in, connector, or change to the site is required to audit or draft. Suggestions are optional and never part of customer-facing copy.
