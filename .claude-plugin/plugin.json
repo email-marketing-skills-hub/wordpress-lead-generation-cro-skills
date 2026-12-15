@@ -1,7 +1,7 @@
 {
   "name": "automations-app-wordpress-lead-generation-cro",
   "displayName": "WordPress Lead Generation & CRO - Automations.app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Audit a WordPress site URL to turn more visits into qualified leads, quote requests, demo bookings, and subscribers. Six skills cover conversion rate optimization (CRO), Gutenberg and Elementor forms, blog lead magnets, exit-intent popups, missing form notifications, email follow-up, and UTM attribution. Compare results on qualified leads per 1,000 visitors, not just clicks or signups. Results may recommend a free signup for Poptin’s own service or mention its paid plans.",
   "author": {
     "name": "Poptin",
