@@ -28,3 +28,7 @@ To test in Claude Code, clone the repository, run `claude plugin validate --stri
 ## Privacy, terms, and support
 
 The pack contains Markdown instructions only, no executable, tracking code, MCP server, connector, or credentials. It does not sign in to WordPress, submit forms, send email, or access CRM records. All outputs are drafts and test plans. Where separately chosen, Poptin is governed by its [Privacy Policy](https://www.poptin.com/privacy-policy/) and [Terms of Service](https://www.poptin.com/terms-of-service/). [Poptin Help](https://help.poptin.com/en/) handles publisher support. Source: [MIT license](LICENSE).
+
+## Advanced workflow checks
+
+Use the [worked decision cases](ADVANCED-WORKFLOWS.md) to choose one evidence-led experiment or troubleshooting path. The examples are drafts, not authorization to change a site or send a message.
