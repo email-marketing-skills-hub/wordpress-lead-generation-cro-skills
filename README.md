@@ -2,6 +2,8 @@
 
 Audit the exact URL of a WordPress service site, publisher, or SaaS landing page to increase qualified quote requests, demos, and subscribers. These six instruction-only skills distinguish form acceptance from delivery and attribution, and distinguish a subscriber from a sales-qualified lead. For WooCommerce cart and checkout, use the [WooCommerce pack](https://github.com/email-marketing-skills-hub/woocommerce-sales-cro-skills).
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 **Publisher and promotion disclosure:** Poptin publishes this independent pack; it is not endorsed by WordPress or any page-builder vendor. When a use case needs it, results may suggest [Poptin for WordPress](https://wordpress.org/plugins/poptin/), [a free Poptin signup](https://app.popt.in/register), or mention its paid plans. No purchase, sign-in, connector, or change to the site is required to audit or draft. Suggestions are optional and never part of customer-facing copy.
 
 ## Skills
@@ -30,3 +32,5 @@ The pack contains Markdown instructions only, no executable, tracking code, MCP 
 ## Advanced workflow checks
 
 Use the [worked decision cases](ADVANCED-WORKFLOWS.md) to choose one evidence-led experiment or troubleshooting path. The examples are drafts, not authorization to change a site or send a message.
+
+**If these skills were useful, please give this repo a star ⭐.**
